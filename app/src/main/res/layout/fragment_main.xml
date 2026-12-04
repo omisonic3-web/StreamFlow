@@ -10,10 +10,10 @@
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:layout_alignParentTop="true"
-        android:background="?attr/colorPrimary"
+        android:background="@color/streamflow_surface"
         app:tabRippleColor="@color/white"
         app:tabIconTint="@color/white"
-        app:tabIndicatorColor="@color/white"
+        app:tabIndicatorColor="@color/streamflow_accent"
         app:tabGravity="fill"
         app:tabMinWidth="60dp" />
 
