@@ -49,6 +49,11 @@
     <color name="black_card_item_contrast_color">#151E2B</color>
     <color name="black_border_color">#25FFFFFF</color>
 
+    <!-- StreamFlow premium surfaces -->
+    <color name="streamflow_surface">#111A28</color>
+    <color name="streamflow_accent">#7DD3FC</color>
+    <color name="streamflow_surface_light">#F8FAFF</color>
+
     <!-- Miscellaneous -->
     <color name="queue_background_color">@color/dark_queue_background_color</color>
     <color name="drawer_header_font_color">#F2FFFFFF</color>
